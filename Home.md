@@ -5,3 +5,4 @@
 03. Mouse 위치값 받는 Input Reader 생성
 04. Player의 움직임 구현
 05. Asset Import
+06. 2D Simple Directional Animator 제작
