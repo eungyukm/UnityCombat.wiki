@@ -6,4 +6,6 @@
 04. Player의 움직임 구현
 05. Asset Import
 06. 2D Simple Directional Animator 제작
-07. Combo Attack
+07. Combo Attack     
+08. Multi NetWork
+09. Photon Setting           
