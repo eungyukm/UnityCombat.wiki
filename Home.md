@@ -7,4 +7,3 @@
 05. Asset Import
 06. 2D Simple Directional Animator 제작
 07. Combo Attack
-08. NetWork
