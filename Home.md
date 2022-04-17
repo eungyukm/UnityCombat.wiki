@@ -9,4 +9,4 @@
 07. Combo Attack     
 08. Multi NetWork
 09. Photon Setting           
-10. Photon View 컴포넌트
+10. Photon 컴포넌트
